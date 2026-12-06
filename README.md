@@ -130,6 +130,7 @@ This repository provides the source code for three plugins in [Dify](https://git
 - [AWS Services as Tools Integrated into Dify](https://mp.weixin.qq.com/s/ZZK4Qh0kcnlZHIdO82nVZA)
 - [Dify and SageMaker ASR/TTS Integration](https://mp.weixin.qq.com/s/g2aey251YPk-tekL1uc_nw)
 - [How to use bedrock inference profile](https://github.com/user-attachments/assets/938e879a-b7dd-44e5-a096-4c22f67b319b)
+- [SpecStream](https://specstream.ai) : Live web search API, URL extraction, and 13.8M+ structured global datasets with official toolkits for DeepSeek, Qwen Agent, and LobeChat.
 
 ### Related Blogs/Documents
 
